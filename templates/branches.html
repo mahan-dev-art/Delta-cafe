@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>شعبه های ما😊</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css">
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <style>
+    .branches {
+      padding: 80px 60px;
+      background: #fff8f0;
+      text-align: center;
+    }
+
+    #map {
+      height: 450px;
+      width: 100%;
+      margin-top: 30px;
+      border-radius: 15px;
+      border: 2px solid #c08552;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    }
+  </style>
+</head>
+
+<body>
+  <section class="branches">
+    <h2>شعبه‌های ما</h2>
+    <p>ما را در نزدیک‌ترین شعبه تجربه کنید</p>
+
+    <div id="map"></div>
+  </section>
+  <script src="{{ url_for('static' , filename = 'js/branches.js') }}"></script>
+</body>
+
+</html>

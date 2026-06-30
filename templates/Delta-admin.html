@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fa">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Coffee Menu Admin</title>
+    <link rel="stylesheet" href="{{ url_for('static' , filename = 'css/login.css') }}">
+</head>
+
+<body>
+
+    <!-- LOGIN -->
+    <div id="loginBox">
+        <h2>ورود مدیر ☕</h2>
+        <input id="pass" type="password" placeholder="رمز">
+        <br>
+        <button onclick="login()">ورود</button>
+    </div>
+
+    <!-- ADMIN -->
+    <div id="adminPanel">
+
+        <h2>پنل مدیریت منو</h2>
+
+        <form method="post">
+            <input name="name" placeholder="نام قهوه">
+            <input name="desc" placeholder="توضیحات">
+            <input name="price" placeholder="قیمت">
+            <button>افزودن</button>
+        </form>
+
+        <h2>منو ☕</h2>
+
+        <div class="parent">
+            {% for coffee in menu %}
+                <div class="menu-grid">
+                    <h2>{{ coffee.name }}</h2>
+                    <p>{{ coffee.desc }}</p>
+                    <p>{{ coffee.price }} تومان</p>
+                </div>
+            {% endfor %}
+        </div>
+
+    </div>
+    <script src="{{ url_for('static' , filename = 'js/login.js') }}"></script>
+</body>
+
+</html>
